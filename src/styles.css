@@ -83,7 +83,7 @@ img.customControlApplyIcon {
     align-items: center;
     background: #000;
     box-sizing: border-box;
-    display: flex;
+    display: flex !important;
     flex-wrap: wrap;
     gap: 0;
     justify-content: center;

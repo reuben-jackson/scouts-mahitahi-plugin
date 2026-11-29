@@ -2,6 +2,10 @@
 
 Versions follow [Semantic Versioning](https://semver.org): MAJOR for breaking changes, MINOR for new features, PATCH for fixes (including fixes for Mahi Tahi page changes).
 
+## 1.10.2 - 2026-11-29
+
+- The quick-links bar now keeps its flex layout when page styles such as `.slds-scope nav` would override it.
+
 ## 1.10.1 - 2026-11-11
 
 - The quick-links bar is no longer shown on the login page (`/s/login/`).
